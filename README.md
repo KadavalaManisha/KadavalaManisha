@@ -1,4 +1,4 @@
-                                                          ## Hi there, I'm Manisha Kadavala 👋
+## Hi there, I'm Manisha Kadavala 👋
 
 MCA Graduate | Aspiring DevOps & Cloud Engineer | Software Developer
 
